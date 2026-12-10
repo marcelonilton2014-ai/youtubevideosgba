@@ -1,5 +1,5 @@
 {
- "rev": 45,
+ "rev": 46,
  "projects": [
   {
    "id": "pmvgrcjil",
@@ -404,6 +404,30 @@
      "t": "Sacramento da Comunhão - Ramon e Rafael | O Som da Igreja 2",
      "c": "Ramone Rafael",
      "d": "2026-10-30"
+    },
+    {
+     "id": "bsJ75iaS7zY",
+     "t": "Voz de Trovão - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-27"
+    },
+    {
+     "id": "eXdmXCI2QkY",
+     "t": "A Ele a Glória - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-30"
+    },
+    {
+     "id": "hLsjucljfFs",
+     "t": "Lindo Momento - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-25"
+    },
+    {
+     "id": "ZiZscC_qn_U",
+     "t": "Meu Pai - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-23"
     }
    ]
   },
