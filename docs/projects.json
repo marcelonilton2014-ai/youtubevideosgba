@@ -1,5 +1,5 @@
 {
- "rev": 44,
+ "rev": 45,
  "projects": [
   {
    "id": "pmvgrcjil",
@@ -380,6 +380,30 @@
      "t": "Jesus Meu Esposo - Ramon e Rafael | O Som da Igreja 2",
      "c": "Ramone Rafael",
      "d": "2026-10-26"
+    },
+    {
+     "id": "TSclXAPFNuI",
+     "t": "Meu Mestre - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-13"
+    },
+    {
+     "id": "-XUGwH0GHCk",
+     "t": "Perdoa-me - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-11"
+    },
+    {
+     "id": "W5TyHQbB2xg",
+     "t": "Um Novo Dia - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-11-09"
+    },
+    {
+     "id": "mJ_d02XUPm8",
+     "t": "Sacramento da Comunhão - Ramon e Rafael | O Som da Igreja 2",
+     "c": "Ramone Rafael",
+     "d": "2026-10-30"
     }
    ]
   },
